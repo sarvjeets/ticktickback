@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+# Real backups stay out of the repo; only the synthetic fixture in tests/
+# is checked in.
+*backup*.csv
+tokens.json
+ticktickback-backups/
+.DS_Store

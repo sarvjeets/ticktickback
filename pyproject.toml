@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ticktickback"
+version = "0.1.0"
+description = "Back up TickTick tasks into TickTick's own native backup format (CSV), so the file can be re-imported with TickTick's Import Backup."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+ticktickback = "ticktickback.cli:main"
+
