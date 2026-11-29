@@ -103,7 +103,7 @@ def cmd_backup(args) -> int:
         f"(open {manifest['open']}, completed {manifest['completed']})"
     )
     manifest_path = out_path.rsplit(".", 1)[0] + ".manifest.json"
-    print(f"Manifest: {manifest_path} (known API gaps are listed there)")
+    print(f"Manifest: {manifest_path}")
     if args.reference:
         print()
         return cmd_verify(argparse.Namespace(
