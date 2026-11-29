@@ -1,0 +1,13 @@
+﻿"2026-11-24+0000"
+"Version: 7.2"
+"Status: 
+0 Normal
+-1 Abandoned 
+2 Completed"
+"Folder Name","List Name","Title","Kind","Tags","Content","Is Check list","Start Date","Due Date","Reminder","Repeat","Priority","Status","Created Time","Completed Time","Order","Timezone","Is All Day","Is Floating","Column Name","Column Order","View Mode","taskId","parentId","projectKind"
+"","Demo","Buy milk","TEXT","groceries","","N","2026-11-24T08:00:00+0000","2026-11-24T08:00:00+0000","PT0S","","0","0","2026-11-20T10:00:00+0000","","-1000","America/Los_Angeles","true","false",,,"list","1","","TASK"
+"","Demo","Pack for trip","CHECKLIST","","▪Passport▫Charger","Y","","","","","5","0","2026-11-21T10:00:00+0000","","-900","America/Los_Angeles","false","false",,,"list","2","","TASK"
+"","Demo","Renew passport","TEXT","","","N","","","","FREQ=YEARLY;INTERVAL=1;BYMONTH=2;BYMONTHDAY=12","0","2","2024-01-01T10:00:00+0000","2026-02-12T10:00:00+0000","-800","America/Los_Angeles","true","false",,,"list","3","","TASK"
+"","Demo","Plan route","TEXT","","","N","","","","","0","0","2026-11-22T10:00:00+0000","","-700","America/Los_Angeles","false","false",,,"list","4","","TASK"
+"","Demo","Book hotel","TEXT","","","N","","","","","0","0","2026-11-22T11:00:00+0000","","-600","America/Los_Angeles","false","false",,,"list","5","4","TASK"
+"","Notes","A joke","NOTE","funny","Why did the chicken cross the road?To get to the other side.","N","","","","","0","0","2026-11-23T10:00:00+0000","","-500","America/Los_Angeles",,"false",,,"list","6","","NOTE"
